@@ -1,5 +1,5 @@
 <h1 align="center"> Olá 👋🏼, me chamo Juan Sales! <br>  Analista de Tecnologia 🖥 e Biólogo 🌎 </h1>
-<h5>Residente em Tecnologia da Informação e Comunicação <br> Desenvolvedor Web Full-Stack <br> Estudante de Tecnologia (Analises e Desenvolvimento de Sistemas) 💻</h5>
+<h5>Participante dos Programadores Cariocas 2022 <br> Residência em TIC (Tecnologia da Informação e Comunicação) <br> Analista e Desenvolvedor de Sistemas 💻</h5>
 
 <h2 align="center"> ⚡️ Meu desempenho: ⚡️</h2>
 <div align="center">
